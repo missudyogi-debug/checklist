@@ -1,0 +1,829 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<<
+/Producer (pypdf)
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 2
+/Kids [ 4 0 R 12 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+4 0 obj
+<<
+/Contents 5 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/ExtGState <<
+/gRLs0 <<
+/ca 0.13
+>>
+>>
+/Font <<
+/F1 6 0 R
+/F1-0 7 0 R
+/F2 8 0 R
+/F2-0 9 0 R
+/F3 10 0 R
+/F4 11 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+5 0 obj
+<<
+/Length 7477
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 7.5 Tf 9 TL ET
+.4 .439216 .521569 rg
+BT 1 0 0 1 51.02362 34.01575 Tm (Complete Bakery Business Consulting Checklist) Tj T* ET
+BT 1 0 0 1 520.4845 34.01575 Tm (Page 1) Tj T* ET
+Q
+q
+1 0 0 1 54.18898 769.3701 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 5 Tm /F2 19 Tf 24 TL 23.83732 0 Td (Complete Bakery Business Consulting Checklist) Tj T* -23.83732 0 Td ET
+Q
+Q
+q
+1 0 0 1 54.18898 750.3701 cm
+q
+.321569 .380392 .454902 rg
+BT 1 0 0 1 0 4.5 Tm /F1 9.5 Tf 14 TL 69.17132 0 Td (Website Security \177 Website Improvements \177 Store Audit \177 Marketing \177 Sales Growth) Tj T* -69.17132 0 Td ET
+Q
+Q
+q
+1 0 0 1 54.18898 713.3701 cm
+q
+BT 1 0 0 1 0 14 Tm 12 TL /F2 10 Tf 0 0 0 rg (Purpose:) Tj /F1 10 Tf ( A practical checklist for reviewing a bakery's website and overall business operations. Use only the) Tj T* (actions relevant to the client's actual situation.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 688.3701 cm
+q
+BT 1 0 0 1 0 4 Tm 16 TL /F2 12 Tf .090196 .211765 .364706 rg /F3 12 Tf 16 TL (n) Tj /F2 12 Tf 16 TL ( 1. Website Hack Recovery & Security) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 669.8701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 13 3.7 Tm /F1 8.8 Tf 12.5 TL -9 0 Td (\177 Contact the hosting provider and report the incident; preserve website and server logs.) Tj T* 9 0 Td ET
+Q
+Q
+q
+1 0 0 1 54.18898 638.8701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 13 16.2 Tm /F1 8.8 Tf 12.5 TL -9 0 Td (\177 Change passwords for hosting, domain, CMS/admin, business email, FTP/SFTP, and database accounts from a clean) Tj T* 9 0 Td (device.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 620.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 13 3.7 Tm /F1 8.8 Tf 12.5 TL -9 0 Td (\177 Enable Two-Factor Authentication \(2FA\) and revoke unknown sessions, users, and API tokens.) Tj T* 9 0 Td ET
+Q
+Q
+q
+1 0 0 1 54.18898 601.8701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 13 3.7 Tm /F1 8.8 Tf 12.5 TL -9 0 Td (\177 Investigate the entry point and scan for malware, backdoors, injected code, and suspicious redirects.) Tj T* 9 0 Td ET
+Q
+Q
+q
+1 0 0 1 54.18898 583.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 13 3.7 Tm /F1 8.8 Tf 12.5 TL -9 0 Td (\177 Restore only from a known-clean backup, or have a qualified security professional clean/rebuild the site.) Tj T* 9 0 Td ET
+Q
+Q
+q
+1 0 0 1 54.18898 564.8701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 13 3.7 Tm /F1 8.8 Tf 12.5 TL -9 0 Td (\177 Update CMS, themes, plugins, and server software; remove unused or vulnerable extensions.) Tj T* 9 0 Td ET
+Q
+Q
+q
+1 0 0 1 54.18898 546.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 13 3.7 Tm /F1 8.8 Tf 12.5 TL -9 0 Td (\177 Rotate database passwords, API keys, and payment gateway credentials if they may have been exposed.) Tj T* 9 0 Td ET
+Q
+Q
+q
+1 0 0 1 54.18898 527.8701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 13 3.7 Tm /F1 8.8 Tf 12.5 TL -9 0 Td (\177 Review DNS settings, SSL/TLS certificate, redirects, and domain access.) Tj T* 9 0 Td ET
+Q
+Q
+q
+1 0 0 1 54.18898 509.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 13 3.7 Tm /F1 8.8 Tf 12.5 TL -9 0 Td (\177 Add a reputable firewall/WAF, login rate limiting, least-privilege access, and secure file permissions.) Tj T* 9 0 Td ET
+Q
+Q
+q
+1 0 0 1 54.18898 490.8701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 13 3.7 Tm /F1 8.8 Tf 12.5 TL -9 0 Td (\177 Schedule automatic backups in a separate secure location; test that backups can be restored.) Tj T* 9 0 Td ET
+Q
+Q
+q
+1 0 0 1 54.18898 472.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 13 3.7 Tm /F1 8.8 Tf 12.5 TL -9 0 Td (\177 Monitor logs, malware alerts, downtime, and unexpected website changes.) Tj T* 9 0 Td ET
+Q
+Q
+q
+1 0 0 1 54.18898 447.3701 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL /F3 12 Tf 16 TL (n) Tj /F2 12 Tf 16 TL ( 2. Website Improvements) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 428.8701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 13 3.7 Tm /F1 8.8 Tf 12.5 TL -9 0 Td (\177 Make the website mobile-friendly and easy to navigate.) Tj T* 9 0 Td ET
+Q
+Q
+q
+1 0 0 1 54.18898 410.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 13 3.7 Tm /F1 8.8 Tf 12.5 TL -9 0 Td (\177 Improve page loading speed and fix broken links or errors.) Tj T* 9 0 Td ET
+Q
+Q
+q
+1 0 0 1 54.18898 391.8701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 13 3.7 Tm /F1 8.8 Tf 12.5 TL -9 0 Td (\177 Add updated product photos, descriptions, and clear prices.) Tj T* 9 0 Td ET
+Q
+Q
+q
+1 0 0 1 54.18898 373.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 13 3.7 Tm /F1 8.8 Tf 12.5 TL -9 0 Td (\177 Display business address, phone number, opening hours, and Google Maps location.) Tj T* 9 0 Td ET
+Q
+Q
+q
+1 0 0 1 54.18898 354.8701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 13 3.7 Tm /F1 8.8 Tf 12.5 TL -9 0 Td (\177 Add a clear WhatsApp or phone enquiry button.) Tj T* 9 0 Td ET
+Q
+Q
+q
+1 0 0 1 54.18898 336.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 13 3.7 Tm /F1 8.8 Tf 12.5 TL -9 0 Td (\177 Test contact forms, order process, checkout, and payment gateway.) Tj T* 9 0 Td ET
+Q
+Q
+q
+1 0 0 1 54.18898 317.8701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 13 3.7 Tm /F1 8.8 Tf 12.5 TL -9 0 Td (\177 Use clear calls-to-action such as Order Now, Enquire, or View Menu.) Tj T* 9 0 Td ET
+Q
+Q
+q
+1 0 0 1 54.18898 299.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 13 3.7 Tm /F1 8.8 Tf 12.5 TL -9 0 Td (\177 Check website analytics and Google Search Console for errors or security warnings.) Tj T* 9 0 Td ET
+Q
+Q
+q
+1 0 0 1 54.18898 274.3701 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL /F3 12 Tf 16 TL (n) Tj /F2 12 Tf 16 TL ( 3. Bakery Store Audit) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 255.8701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 13 3.7 Tm /F1 8.8 Tf 12.5 TL -9 0 Td (\177 Check storefront visibility, signboard, cleanliness, and ease of finding the shop.) Tj T* 9 0 Td ET
+Q
+Q
+q
+1 0 0 1 54.18898 237.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 13 3.7 Tm /F1 8.8 Tf 12.5 TL -9 0 Td (\177 Improve product display so popular and fresh products are easy to notice.) Tj T* 9 0 Td ET
+Q
+Q
+q
+1 0 0 1 54.18898 218.8701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 13 3.7 Tm /F1 8.8 Tf 12.5 TL -9 0 Td (\177 Keep menu and pricing clear and easy to understand.) Tj T* 9 0 Td ET
+Q
+Q
+q
+1 0 0 1 54.18898 200.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 13 3.7 Tm /F1 8.8 Tf 12.5 TL -9 0 Td (\177 Review packaging for hygiene, product protection, branding, and contact details.) Tj T* 9 0 Td ET
+Q
+Q
+q
+1 0 0 1 54.18898 181.8701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 13 3.7 Tm /F1 8.8 Tf 12.5 TL -9 0 Td (\177 Observe staff communication, service speed, and order handling.) Tj T* 9 0 Td ET
+Q
+Q
+q
+1 0 0 1 54.18898 163.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 13 3.7 Tm /F1 8.8 Tf 12.5 TL -9 0 Td (\177 Review peak-hour waiting time, stock availability, and product wastage.) Tj T* 9 0 Td ET
+Q
+Q
+q
+1 0 0 1 54.18898 144.8701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 13 3.7 Tm /F1 8.8 Tf 12.5 TL -9 0 Td (\177 Check product quality and consistency.) Tj T* 9 0 Td ET
+Q
+Q
+q
+1 0 0 1 54.18898 126.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 13 3.7 Tm /F1 8.8 Tf 12.5 TL -9 0 Td (\177 Identify best-selling products and slow-moving items.) Tj T* 9 0 Td ET
+Q
+Q
+q
+1 0 0 1 54.18898 101.3701 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL /F3 12 Tf 16 TL (n) Tj /F2 12 Tf 16 TL ( 4. Customer Experience) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 82.87008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 13 3.7 Tm /F1 8.8 Tf 12.5 TL -9 0 Td (\177 Understand what customers like and what complaints they raise.) Tj T* 9 0 Td ET
+Q
+Q
+q
+1 0 0 1 54.18898 64.37008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 13 3.7 Tm /F1 8.8 Tf 12.5 TL -9 0 Td (\177 Collect customer feedback and respond politely to complaints.) Tj T* 9 0 Td ET
+Q
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+q
+0.819152 0.573576 -0.573576 0.819152 297.6378 420.9449 cm
+0.2 0.35 0.55 rg
+/gRLs0 gs
+BT
+/F2-0 34 Tf
+40.8 TL
+ET
+BT
+1 0 0 1 -98.243 0 Tm
+(Miss\056udyogi) Tj
+T*
+ET
+Q
+Q
+
+
+endstream
+endobj
+6 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+7 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+8 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+9 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+10 0 obj
+<<
+/BaseFont /ZapfDingbats
+/Name /F3
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+11 0 obj
+<<
+/BaseFont /Helvetica-Oblique
+/Encoding /WinAnsiEncoding
+/Name /F4
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+12 0 obj
+<<
+/Contents 13 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/ExtGState <<
+/gRLs0 <<
+/ca 0.13
+>>
+>>
+/Font <<
+/F1 6 0 R
+/F1-0 14 0 R
+/F2 8 0 R
+/F2-0 15 0 R
+/F3 10 0 R
+/F4 11 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+13 0 obj
+<<
+/Length 6747
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 7.5 Tf 9 TL ET
+.4 .439216 .521569 rg
+BT 1 0 0 1 51.02362 34.01575 Tm (Complete Bakery Business Consulting Checklist) Tj T* ET
+BT 1 0 0 1 520.4845 34.01575 Tm (Page 2) Tj T* ET
+Q
+q
+1 0 0 1 54.18898 780.8701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 13 3.7 Tm /F1 8.8 Tf 12.5 TL -9 0 Td (\177 Make ordering, payment, pickup, and delivery simple.) Tj T* 9 0 Td ET
+Q
+Q
+q
+1 0 0 1 54.18898 762.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 13 3.7 Tm /F1 8.8 Tf 12.5 TL -9 0 Td (\177 Keep product information, prices, and availability transparent.) Tj T* 9 0 Td ET
+Q
+Q
+q
+1 0 0 1 54.18898 743.8701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 13 3.7 Tm /F1 8.8 Tf 12.5 TL -9 0 Td (\177 Train staff to communicate politely and handle orders correctly.) Tj T* 9 0 Td ET
+Q
+Q
+q
+1 0 0 1 54.18898 725.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 13 3.7 Tm /F1 8.8 Tf 12.5 TL -9 0 Td (\177 Create a simple process to encourage repeat customers.) Tj T* 9 0 Td ET
+Q
+Q
+q
+1 0 0 1 54.18898 700.3701 cm
+q
+BT 1 0 0 1 0 4 Tm 16 TL /F2 12 Tf .090196 .211765 .364706 rg /F3 12 Tf 16 TL (n) Tj /F2 12 Tf 16 TL ( 5. Marketing & Local Visibility) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 681.8701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 13 3.7 Tm /F1 8.8 Tf 12.5 TL -9 0 Td (\177 Update Google Business Profile with correct address, phone, hours, photos, and menu.) Tj T* 9 0 Td ET
+Q
+Q
+q
+1 0 0 1 54.18898 663.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 13 3.7 Tm /F1 8.8 Tf 12.5 TL -9 0 Td (\177 Ask satisfied customers for honest Google reviews; never buy or fake reviews.) Tj T* 9 0 Td ET
+Q
+Q
+q
+1 0 0 1 54.18898 644.8701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 13 3.7 Tm /F1 8.8 Tf 12.5 TL -9 0 Td (\177 Post product photos, short videos, offers, and location details on Instagram/Facebook.) Tj T* 9 0 Td ET
+Q
+Q
+q
+1 0 0 1 54.18898 626.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 13 3.7 Tm /F1 8.8 Tf 12.5 TL -9 0 Td (\177 Set up WhatsApp Business catalogue, business hours, location, and quick replies.) Tj T* 9 0 Td ET
+Q
+Q
+q
+1 0 0 1 54.18898 607.8701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 13 3.7 Tm /F1 8.8 Tf 12.5 TL -9 0 Td (\177 Explore local promotions with nearby offices, housing societies, events, and businesses.) Tj T* 9 0 Td ET
+Q
+Q
+q
+1 0 0 1 54.18898 589.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 13 3.7 Tm /F1 8.8 Tf 12.5 TL -9 0 Td (\177 Promote seasonal products, celebration cakes, combos, and bulk orders.) Tj T* 9 0 Td ET
+Q
+Q
+q
+1 0 0 1 54.18898 570.8701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 13 3.7 Tm /F1 8.8 Tf 12.5 TL -9 0 Td (\177 Track which channels bring enquiries and actual orders.) Tj T* 9 0 Td ET
+Q
+Q
+q
+1 0 0 1 54.18898 545.8701 cm
+q
+BT 1 0 0 1 0 4 Tm 16 TL /F2 12 Tf .090196 .211765 .364706 rg /F3 12 Tf 16 TL (n) Tj /F2 12 Tf 16 TL ( 6. Sales & Business Growth) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 527.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 13 3.7 Tm /F1 8.8 Tf 12.5 TL -9 0 Td (\177 Track daily sales, expenses, and profit margins.) Tj T* 9 0 Td ET
+Q
+Q
+q
+1 0 0 1 54.18898 508.8701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 13 3.7 Tm /F1 8.8 Tf 12.5 TL -9 0 Td (\177 Calculate product-wise costs and pricing; review whether prices cover costs.) Tj T* 9 0 Td ET
+Q
+Q
+q
+1 0 0 1 54.18898 490.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 13 3.7 Tm /F1 8.8 Tf 12.5 TL -9 0 Td (\177 Identify best-selling and low-performing products.) Tj T* 9 0 Td ET
+Q
+Q
+q
+1 0 0 1 54.18898 471.8701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 13 3.7 Tm /F1 8.8 Tf 12.5 TL -9 0 Td (\177 Plan inventory to reduce stock-outs and wastage.) Tj T* 9 0 Td ET
+Q
+Q
+q
+1 0 0 1 54.18898 453.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 13 3.7 Tm /F1 8.8 Tf 12.5 TL -9 0 Td (\177 Test combos and offers, then measure their effect on orders and profit.) Tj T* 9 0 Td ET
+Q
+Q
+q
+1 0 0 1 54.18898 434.8701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 13 3.7 Tm /F1 8.8 Tf 12.5 TL -9 0 Td (\177 Consider loyalty rewards or repeat-customer offers.) Tj T* 9 0 Td ET
+Q
+Q
+q
+1 0 0 1 54.18898 416.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 13 3.7 Tm /F1 8.8 Tf 12.5 TL -9 0 Td (\177 Set realistic monthly targets for enquiries, orders, average bill value, and sales.) Tj T* 9 0 Td ET
+Q
+Q
+q
+1 0 0 1 54.18898 397.8701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 13 3.7 Tm /F1 8.8 Tf 12.5 TL -9 0 Td (\177 Review results regularly and adjust the plan based on actual data.) Tj T* 9 0 Td ET
+Q
+Q
+q
+1 0 0 1 54.18898 372.8701 cm
+q
+BT 1 0 0 1 0 4 Tm 16 TL /F2 12 Tf .090196 .211765 .364706 rg /F3 12 Tf 16 TL (n) Tj /F2 12 Tf 16 TL ( 7. Consultation Action Plan & Measurement) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 354.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 13 3.7 Tm /F1 8.8 Tf 12.5 TL -9 0 Td (\177 Record the main problems observed during the store and website audit.) Tj T* 9 0 Td ET
+Q
+Q
+q
+1 0 0 1 54.18898 335.8701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 13 3.7 Tm /F1 8.8 Tf 12.5 TL -9 0 Td (\177 Prioritise urgent security issues before marketing or design changes.) Tj T* 9 0 Td ET
+Q
+Q
+q
+1 0 0 1 54.18898 317.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 13 3.7 Tm /F1 8.8 Tf 12.5 TL -9 0 Td (\177 List each recommended change, its owner, cost, and completion date.) Tj T* 9 0 Td ET
+Q
+Q
+q
+1 0 0 1 54.18898 298.8701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 13 3.7 Tm /F1 8.8 Tf 12.5 TL -9 0 Td (\177 Record baseline figures before making changes: sales, enquiries, orders, average bill value, and repeat customers.) Tj T* 9 0 Td ET
+Q
+Q
+q
+1 0 0 1 54.18898 280.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 13 3.7 Tm /F1 8.8 Tf 12.5 TL -9 0 Td (\177 Review progress after 2\2264 weeks and compare like-for-like periods.) Tj T* 9 0 Td ET
+Q
+Q
+q
+1 0 0 1 54.18898 261.8701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 13 3.7 Tm /F1 8.8 Tf 12.5 TL -9 0 Td (\177 Report results honestly; do not claim that a change caused sales growth unless the evidence supports it.) Tj T* 9 0 Td ET
+Q
+Q
+q
+1 0 0 1 54.18898 252.8701 cm
+Q
+q
+1 0 0 1 54.18898 227.8701 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Important Security Note) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 197.8701 cm
+q
+.321569 .380392 .454902 rg
+BT 1 0 0 1 0 14.2 Tm /F4 7.8 Tf 11 TL (For a real website compromise, work with the hosting provider and a qualified website security professional. If customer personal information) Tj T* (or payment data may have been exposed, contact relevant providers and follow applicable notification and reporting requirements.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 172.8701 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Case Study Reminder) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 142.8701 cm
+q
+.321569 .380392 .454902 rg
+BT 1 0 0 1 0 14.2 Tm /F4 7.8 Tf 11 TL (This checklist contains possible consulting actions, not a record of work already completed. For a public case study or Reel, mention only the) Tj T* (changes actually made and describe sales results accurately.) Tj T* ET
+Q
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+q
+0.819152 0.573576 -0.573576 0.819152 297.6378 420.9449 cm
+0.2 0.35 0.55 rg
+/gRLs0 gs
+BT
+/F2-0 34 Tf
+40.8 TL
+ET
+BT
+1 0 0 1 -98.243 0 Tm
+(Miss\056udyogi) Tj
+T*
+ET
+Q
+Q
+
+
+endstream
+endobj
+14 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+15 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+xref
+0 16
+0000000000 65535 f 
+0000000015 00000 n 
+0000000054 00000 n 
+0000000120 00000 n 
+0000000169 00000 n 
+0000000485 00000 n 
+0000008014 00000 n 
+0000008121 00000 n 
+0000008228 00000 n 
+0000008340 00000 n 
+0000008452 00000 n 
+0000008536 00000 n 
+0000008652 00000 n 
+0000008972 00000 n 
+0000015772 00000 n 
+0000015880 00000 n 
+trailer
+<<
+/Size 16
+/Root 3 0 R
+/Info 1 0 R
+>>
+startxref
+15993
+%%EOF
+3 1 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+ /AF [17 0 R] /Names << /EmbeddedFiles << /Names [(Content Credentials) 17 0 R] >> >> >>
+endobj
+16 0 obj
+<< /Length 24276 /Type /EmbeddedFile /Subtype /application#2Fc2pa >>
+stream
+  ^‘jumb   jumdc2pa  Ä  ™ 8õqc2pa   ^Æjumb   Gjumdc2ma  Ä  ™ 8õqurn:c2pa:b9ec2475-ce9d-493e-9242-a5fcb2825434   ûjumb   )jumdc2as  Ä  ™ 8õqc2pa.assertions   	πjumb   #jumd@À2ªäHùß*÷ÙCic2pa.icon    bfdb image/svg+xml   	wbidb<svg width="716" height="716" viewBox="0 0 716 716" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M508.749 317.399C516.777 287.314 508.991 253.884 485.389 230.282C461.788 206.681 428.36 198.895 398.273 206.923C376.231 184.928 343.39 174.956 311.148 183.596C278.906 192.234 255.45 217.292 247.36 247.361C217.291 255.451 192.233 278.91 183.595 311.149C174.957 343.391 184.927 376.232 206.924 398.274C198.896 428.359 206.683 461.789 230.284 485.391C253.885 508.992 287.313 516.779 317.401 508.75C339.442 530.745 372.286 540.717 404.525 532.079C436.767 523.441 460.223 498.384 468.313 468.315C498.383 460.224 523.44 436.766 532.078 404.526C540.716 372.285 530.747 339.443 508.749 317.402V317.399ZM470.899 244.776C486.892 260.77 493.488 282.601 490.687 303.412L415.577 260.046C412.411 258.218 408.509 258.218 405.345 260.046L317.401 310.82V277.526C317.401 275.191 318.652 273.005 320.676 271.837L387.644 233.174C414.178 218.353 448.346 222.223 470.901 244.776H470.899ZM357.837 311.144L398.275 334.491V381.185L357.837 404.532L317.398 381.185V334.491L357.837 311.144ZM264.776 269.693C265.207 239.305 285.644 211.649 316.453 203.393C338.3 197.54 360.505 202.744 377.127 215.573L302.014 258.937C298.848 260.764 296.898 264.144 296.898 267.798V369.346L268.065 352.699C266.043 351.531 264.776 349.353 264.776 347.017V269.691V269.693ZM203.391 316.454C209.244 294.608 224.854 277.978 244.276 269.999V356.73C244.276 360.384 246.226 363.763 249.392 365.591L337.337 416.365L308.503 433.013C306.481 434.181 303.961 434.188 301.939 433.02L234.971 394.357C208.868 378.789 195.138 347.261 203.391 316.454ZM244.775 470.9C228.781 454.906 222.186 433.075 224.986 412.264L300.096 455.63C303.263 457.457 307.164 457.457 310.328 455.63L398.273 404.856V438.149C398.273 440.485 397.022 442.671 394.997 443.839L328.029 482.502C301.495 497.322 267.327 493.452 244.772 470.9H244.775ZM450.897 445.982C450.466 476.371 430.029 504.027 399.22 512.283C377.373 518.136 355.168 512.932 338.547 500.102L413.659 456.738C416.826 454.911 418.775 451.532 418.775 447.877V346.329L447.609 362.977C449.631 364.145 450.897 366.323 450.897 368.659V445.985V445.982ZM512.282 399.221C506.429 421.068 490.819 437.697 471.397 445.676V358.946C471.397 355.292 469.448 351.912 466.281 350.085L378.336 299.311L407.17 282.663C409.192 281.495 411.712 281.487 413.734 282.655L480.702 321.318C506.805 336.887 520.536 368.415 512.282 399.221Z" fill="black"/>
+</svg>
+  jumb   )jumdcbor  Ä  ™ 8õqc2pa.actions.v2    ﬂcbor¢gactionsÅ§factionlc2pa.createdqdigitalSourceTypexFhttp://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMediamsoftwareAgent¢dnameegpt-6gversionegpt-6dwhenx2026-12-24T14:44:33.489112ZrallActionsIncludedÙ   §jumb   (jumdcbor  Ä  ™ 8õqc2pa.hash.data    tcbor•jexclusionsÅ¢estart@‰flength^‘dnamenjumbf manifestcalgfsha256dhashX Å√‚É4JSΩïÕÙF‚ËMƒ™ﬁ‘0ÉÕÏ¨1Ú≤‰¸ccpad@  âjumb   'jumdc2cl  Ä  ™ 8õqc2pa.claim.v2   Zcbor¶jinstanceIDx,xmp:iid:238e4238-25f7-4625-b390-7413e5dea143tclaim_generator_info£dnamegChatGPTdicon¢curlx$self#jumbf=c2pa.assertions/c2pa.icondhashX u>=W1í≥®NÎL˚¡åt∑'w÷–6«e6„ÒkspecVersione2.2.0isignaturexMself#jumbf=/c2pa/urn:c2pa:b9ec2475-ce9d-493e-9242-a5fcb2825434/c2pa.signaturercreated_assertionsÉ¢curlx$self#jumbf=c2pa.assertions/c2pa.icondhashX u>=W1í≥®NÎL˚¡åt∑'w÷–6«e6„Ò¢curlx*self#jumbf=c2pa.assertions/c2pa.actions.v2dhashX 2¯ñ™†»'v$˚« lÁ$≠—£#®&`âö«!ﬁ3Yl¢curlx)self#jumbf=c2pa.assertions/c2pa.hash.datadhashX ≤◊u	ON¢ÍÕ˜s:À‡∞LµövÛä»‡Ï˛ƒÇ’hdc:titleiimage.pdfcalgfsha256  P8jumb   (jumdc2cs  Ä  ™ 8õqc2pa.signature   Pcbor“ÑYË¢8$!ÇYà0ÇÑ0Çl†•¸ÈpåÚÄ1ÓDds0	*ÜHÜ˜ 0J1!0USSL.com C2PA ICA R1 202510U
+SSL Corporation10	UUS0260422155105Z270423155104Z0G10	UUS10U
+OpenAI OpCo, LLC10UOpenAI Media Service0Ç"0	*ÜHÜ˜ Ç 0Ç
+Ç ù∫jLMóÍÅâ∂—æ^XNr°ôﬂiq|Â!#”Å¢5úL£J<Ôn+øÊdÆ◊ÑKi$ZcœÍv
+ê≤e€|<ç·˛¡3wØ'ﬁ; :¥cáòÕMúø¥3D™T07F∏˝öyDsWU£c|›¨X/ÊzÆﬁ•ò√ìNHZ¯‡|§íK’l∫ ¬*»íæu‘îgµW™jöm00,◊Uaåj“S∂ x^ECûNí£ÄÒØ[—≤Î˛ãÔ∫◊7	ï´d-ô…áö¯ø.–ÁcÄñöy†7ì6£5…H…,òcÈDõ5¨πßSlúhs»
+9ÃIÛ £Çg0Çc0Uˇ0 0U#0Ä9=G‹óèØà{MsÕÂÓ§•*0o+c0a09+0Ü-http://crt-c2pa.ssl.com/SSL.com-C2PA-I-R1.cer0$+0Ühttp://ocsp-c2pa.ssl.com0U 00
++ÉË^0)U%"0 ++$
++ÉË^0UÛùM‘Àùr¯F
+vG•hOt0Uˇ¿0	+ÉË^
++ÉË^
+03	+ÉË^&$019bc403-5cd7-7669-afe6-fdb17177d4280	*ÜHÜ˜ Ç Ç8óle°7 Ò˘Ìt∫’¶[5ıglœ+fi@Õı¸“rVﬂ ï(Í¯fﬁBC=¯x†h(â≠µÓ¸ı2“å∏_ÁlÄnÎ[|ó[0Á.B∏∆pö˛˛ 	¨5F’†åIEÄ√∫íU«Zùo“Îÿyõñ:ºDê44}ÙA•3ó/.lQR
+m=I∞À«ÜXÃ‹Óû.È∆9∏3\ ⁄Ó W3T.p(J%)Oí|.“˙›g.zËPx9Q∫É:⁄à~ê#êíıbXöÂ¬®sÜû≈ÿqÈÔ\d{ëÓ7/vòxVdÁoB—}íºÖjomdÖÿˇ"ñÌπÔ≤–\Ñ}h]5[K±≈iHyÊhé†ƒaò:L¯¿$yÂ¶h‡Ô˝÷ê÷.-AduV_ìî∂°úä<∂¿ËmÛ≈CÁv,h§ÚÊÀãàïË{*r$Å=!∆cm/%Ä£ô[™)•˝GÍ·˜kÂ˚[P&m+°Ç]1ı›b®|2‹L«•,r0PÄWìÇ‚ËÆ≥ßØY4ÆrÔ*ùÆx¨‚3ÏSµ…ô“(®*7°N´¸Ã~Xõ'mE·¥*úΩ0W°1. .…‚»T€°íOæ$5ò˛/i‹∏M„ﬁ/Ëlı¡ä‚”˛rw”®+‘WóÆáÿ æì∂âYS0ÇO0Ç7†'+c»ÃM-õÑQrlÙú^2QÆﬁ0	*ÜHÜ˜ 0O1&0$USSL.com C2PA RSA Root CA 202510U
+SSL Corporation10	UUS0251222181730Z301221181730Z0J1!0USSL.com C2PA ICA R1 202510U
+SSL Corporation10	UUS0Ç"0	*ÜHÜ˜ Ç 0Ç
+Ç À:¥Õ∏úÀ)V∏yß¯kˆ˘ÿèr√¶ò≠*A⁄a.GRΩtQæ]ÏzÇ∂¿˚˙Ë'•ãË˛bÛ`Ò_H ssï‰NnÃNz5ﬁX·◊Ç‹“GCwõﬂHàyü£9§YN^‡NGóÚuB◊v=∂§"‹Ì∆o‘rFå÷Q«µ∑zÚì˘#'’ÄPuäp†hÈÁºÑ(|ú*Í)©¿/˛…vFU∞/cÍ}ûÙ∞D§@ﬁ@6\DäTkWHˇªo§’Íé¬◊|ÿºŒiø† MìE;ô.y“œûü)ªFŸxc0ñ3Qú^ìm˙Â4JXx≥)l]|∏uï<ôw!{ÿ¥JÎ⁄Õ«
+÷…¢ﬁÆó≥∂Qñ⁄íõ√≤ªPƒ˛∂§Lï]-íjObÂ‡*˜i†ú’πì ⁄—ª^O∆Ø˘)L–…ÏÎÛ≤qP{v'hë˘Pà∏w5ÿÕ°·◊”)ÁJ∆áTY$¬g≤m	5€∫Œ∏F•‡ã⁄·ßüjŒ`“ƒ˜¡ﬁsyU‡p¥ÔÍÃ«˛vâNf
+ià-Ì√F¢*‰å‘úWF-Xb’ ®˙~¯¬ŸajÀ5]†ì£≤e®/ÌÔòÁ¸~∫HÙ™°q¸ìØÍßNsài’B¿˘ÑíÖOÀT≥=:¯›)ey Cûñ∏áXñ!Ô—ë{ £Ç&0Ç"0Uˇ0ˇ 0Uˇ0)U%"0 ++$
++ÉË^0U9=G‹óèØà{MsÕÂÓ§•*0U 00
++ÉË^0U#0Ä¸*Ju:Ä˙ôcìsWÏæì∞}√{0x+l0j0$+0Ühttp://ocsp-c2pa.ssl.com0B+0Ü6http://crt-c2pa.ssl.com/SSL.com-C2PA-Root-2025-RSA.cer0	*ÜHÜ˜ Ç Œ6˙>Ôñ6-éØUfˇ{+ kVıÀ≠Ω*Å≠•¶–M£>ì‰ìi’‰å®nÊ7T‚%úÏef(<3=¢ö¢ªÕgdJÁæt!°n√´&ƒ;,⁄Uπ˝GN‡çxõ7Éƒt;≈GaÔmAr§€]CS…ñNÂ‡:ﬂ®›.—ØXó÷ÁÙ_r#<kœΩ9´åì®èßvY>·íı˜Ÿ˚Fb´nn‘àF†≥/*j_•N⁄¯‘¸ÃŸ£<©wE
+¡˘òπ9ÀÃ°q¿*Çq”‰ˆ%‚Q!m÷ﬂ‰SçoJ}é^¿∫’wy!ÅzŒÌ˜õé∂≤äBVùèkA*˛kúãÓ£(œ_ÛÈ–d÷Ó¬âKÎíœıØ¬'M∏ë°7%ôÊ˝Ä‹Ùº«7{æ¥-gX/Á√≥ãqÂDz0∂•≤u>[#~;”T¶:π«Ã3’j5zÅv/˛W⁄i¯>?ÔTèã{F√cû˙Ìƒ/pÑ+ˆVÇÙßÀ$◊l^${:Ω©X;i≥úè“ptˇãn&ª√´E«SñúGµ∆F´^ı¸àãh£5Â|jïeµ´Îπˇ∫∏‡õJG≤ŒÏ/â}ÓØúMƒ…Œı2=è˜&4˛"ãzÌ˘^^g_Q[€$V˚—Y°∑ﬁöf	∂—Ü.˙}~ïyõDf|6Öˆı£gsigTst2°itstTokensÅ°cvalYå0Çà	*ÜHÜ˜†Çy0Çu10	`ÜHe 0Åà*ÜHÜ˜	†yw0u
++Éø0010	`ÜHe  ÎpkJ∏Ù`¬¯lèo¿w‡Îr ç/∂[ñVŒ⁄"∂	 ˘ü8ƒ§Ä_20261224144443.074495Z0Ä	 ÅﬁHÇ-õÔ†Çf0Çˆ0Ç^†a€F(2äåçJ∑ø˛`„l?q∑0	*ÜHÜ˜ 0{10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Issuing CA0260408174626Z370709174626Z0u10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Leaf0Ç¢0	*ÜHÜ˜ Çè 0ÇäÇÅ Í ≈≠î˝˝'ü«xßa ˇ)a*˚°àÕ_®¢óùâ/ãë»º∞ñê=UÇ¡ñé6j≠âiËê€,D2É®
+ÕwÂ5ËÓ®d[˛∏‡éùÁ °(√5›ß7È"˜	Móö¥Ñs¿.|©PG(†¥i∞á)zY˛5B˘ŸiRJ 7ÚhÃÒ-∑Çñ KF\=§Ü∏KEf8¢NM' ï∫uÃNájüt√ $_ƒ~\Æ˛ÛïÌ ëﬂ<ıÜõ*^÷–›…˙»M√…ÑZI,‰8s`R∏LÓ∆Û∑∂ÿ›j©Œ ∫]÷ƒ\5dÚ#S?bée]p+‘…k	ÅERËWÌZF]⁄]vú%yhÉQ§òÑuëròUˇÿ„Cb±Ìig'Aº≈èÚj+ÉIË·-4ª9ØgΩ¥ï»≤ΩEgÕràî_UK,≠ØÌ•Ù$Øw>ÉädQèëå9ñK∞=Æ˙ô°>å=æ6°.ıcµ £x0v0Uˇ0 0Uˇ¿0U%ˇ0
++0U§'TÇ¢äÄ{=≈ÜÕ?pŸ¬ÉôQx0U#0ÄÚ∞«T=#CÖ‹ s–rÄ=∏®0	*ÜHÜ˜ ÇÅ  ˚$OA¿¿ºò≤2 ç ôH5OƒFV~ß>?∂•#˘*H>‡QùE@x¡ªÉNìP…õ'ñhﬂMŒÚˆ“y´ÔÍ¡⁄?ıòYÊpÕâÙÓGã™ÀÏˇå~·FÿëÊú∏‰4Fˇa“x¯}89„RÌ_fËs¿ r;‰®´éÜ*£7!˘;ﬂ{\TÿL«j*KœCt`Äs£…—wØá©˝µ±Ñjnøà*Œö°ö´¢ûÇH7≈cQó€R|og…iB’œı˚≠^ãê‚‡y<.Éjû•Ë%AèÖÌ‰¡†:ç˛ùRPÔáﬁ·dÕU˘! ﬂ∂)Ôü'n—∫4F´J"OÁbw›E#›a-¬1)èƒπ~y´¥W‘¡Ïœ·\{eI∞ÎM´§«'@N¶¥µèœ|√¥Cßv”^0cÓ®Æ5(td´Z5„[/:>N
+a÷0MCõˇN.∆!π>:, W0ujédK¢–	—◊†g&Amg¯pv∏%&V˘ë&'√KI0Ç~0Çf†ç ∆≈≈⁄∞ºÒNï•Íº0	*ÜHÜ˜ 0x10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Root CA0 260408174626Z21260409174626Z0{10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Issuing CA0Ç¢0	*ÜHÜ˜ Çè 0ÇäÇÅ âº‘π‚»°æaªﬁ<df~ßæúm”©0&<Ù‡k 9ﬂï4Ì©¢eH€7Ü2ÉéÃ
+J†¿Û4l†¿òÕ+ü•ÙÀ|Ÿ&ﬁ~…M¢Ôc[ëÊˆY®“˙N˘Ÿ8+ZÕ`ZòÅò®◊S∆„÷.H¨CW	ÈîÚG˘lEä`∑˜Æ/^¢5NÖ8Öiü4ù–MÿC=Õ4m¸cì¸”pªJËvËjNfI†Ì¸¯æÔö∑®w¨Ô∑8Ãπ‘*3ƒv÷@wÀ˛«]-@”ﬁã<¿÷@AôÀî?,} kR¸û P∑	GE·#U˙±OoTòïÙ}∫¯h·"z‹äëCã∂.C±b†æ $é.Ôø§—MË∏?1œ&=≈ PÍÚŸ$ dÌ’sû.px™ﬁV<˘‘Ä¢Ë≠Øˆ˚®£\Àh´D€0wÚƒ4tkUm∆á˚Ú2<ûqE˜ÏP˚˛÷1&ª–ƒMa‚B€Ø√+n_+Ê‚∞Ôç\DÕ¿s}è¢ÈΩmÇº%eÑ0iÌ £{0y0Uˇ0ˇ 0Uˇ0U%0
++0UÚ∞«T=#CÖ‹ s–rÄ=∏®0U#0ÄX¬@†<Gv+®Ên®ëñéñ»∑Ÿ‰0	*ÜHÜ˜ Ç íÏ7\ﬁlÎd⁄Æ°	0rÆ‹rı;ºz=÷∆·/ˆÉ3}ËW@NLô™k‘ôŸã€k÷L¯ –Y3”°†8\#àD$˚á·ˆì'º°ÌL_g]ˇ5´1“Ï{‘@C7O¬Ñú∫d»∞¢~ö6¯·–Ç≥PC≤‡UΩÄî»YRNJtﬁ]«EXõ∑˙0™;‹Gº’.,π8c,yZ∑›U≠=BﬂàœÒh˛s ‘Z∑ﬁ$óë¿Ág˛‹¶
+Û•F≥QœçØ_„»∏@∆Ω„˘÷Kq–d]Âd¬K¿^w—=«[ûœ{˝îîÁKQ⁄˚dÙ´5îÒˆæ~+›≤ö=P›P√ñdém´sü(;w–óÌoEO±3._FÎÉ∂©aº◊ÇÆ¯Äo¬„i0Êm|:Dí+ò-Ø‹4¡æ•*HÁá»ﬁ8µ3 „ÑPpÒ≤KﬁçOˆë‹_Ö˙ÒÊ—◊ ßÓ¥üˆ!x)Å„pXwÜ§:KóÉFË⁄¬jv…©À!Eæe±†Ü.ÄºYKMõCm¥◊Ñ‡¸’»aêCéjù√Ò!<Ñ]˛;÷ÿ#9E_q˙2˝†ÄïDµO Â√t˝‚NárÜÙQáΩ‘µ+5lí§;kjù∫˝¿;úv¬’9I⁄„î>Pj◊L‚âaùÔÎœ≈√@npz80ÇÊ0ÇŒ†P;lâå$3,è˜Oé˚}ÇÏ0	*ÜHÜ˜ 0x10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Root CA0 260408174625Z21260409174625Z0x10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Root CA0Ç"0	*ÜHÜ˜ Ç 0Ç
+Ç ˆíÈ“∫≠û·¨u®Vÿ™±≥jí_ñyıí∑-$¯ø¿Ø`æ¡öÕyö‹lö˛6ö¡ò§?‰,ù∫••Ps≥
+¬˘ÛƒI/xΩ“ÏºÁ?Ùõ—Ú†a¢,â% Q˘%ú“∆/ÙâƒA˛&”m5ÕÏª5`@®ÖQæˆÓêòÒ*ÿùzkjŸ.ŸcÛÂ\)≈Ü"¡ähÕÎ8û©Pñ[#C˚8ˇB|;:°Q/%…H‹1ˇPrÓ|°wÕoÅaÛ?ønË“±¶6‰k2˚˛w®^õ\››1êLéeˇÅÀAŒ(1S CŒHn}÷d≥)‰¥.:∑TZrVWÛ®j}ÔÊa›e»H	Iô2t
+¢Ã›ì S¨#ΩÇÖ ±ÔæÌ°w Ó:F3¢ûÏØÈ1f¥fo≤âì†~ï!ŒA¯^éÈÕπ¿’3]x––'1œP0rs⁄j¬¿ìœ≠‹dáˆ˚Nàvı>Ôˇí,ôw.ˆ‹ò∂ù	:˝Ù	«è_ZÈ~H	+µäÉÚ[<,Øë¢ùA∑Rh—ø∞¿⁄O`ΩÓ)™Ìáçq\(åçà£%cEÿ¸{aèlFT;\…∞ÇØÉ»±#?ü[Ó¢◊Tµ*SÆªÖ€¶˙óûÏÑârÛz@…∂ÖXG[Ò$a9¢Lﬁÿ∆®"Úûø[L,À £f0d0Uˇ0ˇ0Uˇ0UX¬@†<Gv+®Ên®ëñéñ»∑Ÿ‰0U#0ÄX¬@†<Gv+®Ên®ëñéñ»∑Ÿ‰0	*ÜHÜ˜ Ç X¯ÅëòÚla˛»Ü÷[Ñ¶÷æ∏¶]]IÀ∏°)Õ-ù∏X˘Ñâ=<¯o’j¥*¢UígÅô^µT˚öFÄ„Q S¿¡àWﬁÔÇU~„Ù}Î&¸Éˇ!®¡¨ﬁ€ì´Õ–0v:ìùŒ™g9.Ätﬂm~v/ÈÍPAã8=lÂ‡>Ó/€dT6^æbE∂—!¥Ä<åÎ⁄ú÷J©’Te[k—X~¿IáÎÎK_í;î◊öÜˆ°YŒG8¨√∞td—¿R;°±{(k·ió¯(;'ˇÆ§û˜eÀ†ÙÍπΩîŒD‚ò±
+HhÓU©!•`è˛ ÷}—{Ü úÛ®x–∆⁄@.»Å\b®*¡˚VÁyéØÏÂ€”p˛FÃc®dÒ<ÈØ•dº^øÖ-∞Œ„π”§◊RªpãÜù˚.ø
+ˆ“U+#B+C\Ï°Ça?œqÌ∞˜óÈ‰À¬<¸¨w∑∂‹ ¡LÈâ≤≤/√~ídúµÑﬁÃñ˝â∞KµC}“È≠Ü˝Ÿ-üΩ Ó¿¥GV#|HëNgâ {b¡…^UÒˆ∆Q#WoÔáæ Fyæî±» (ùïäà&UfRÔŸK∫®ZÈ¬,≠ü√\BÛ°ı'dyqå
+Zû˝π˘Eyp·jµ7ñéX˝EøT%åÉ=Ÿ&3#–Xw¶∏1Çh0Çd0Åì0{10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Issuing CAa€F(2äåçJ∑ø˛`„l?q∑0	`ÜHe †Ç%0	*ÜHÜ˜	1*ÜHÜ˜	0/	*ÜHÜ˜	1" 	±™oã≈èÕcO4J‡`l⁄ ™k©QD‘˚…0Å’*ÜHÜ˜	/1Å≈0Å¬0Åø0Åº ΩOπ≤êLÅ6gànÔA·m˛Ÿ"ùø[íJ–¢ƒ`F"z0Åó0§}0{10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Issuing CAa€F(2äåçJ∑ø˛`„l?q∑0	*ÜHÜ˜ ÇÄMç…ø,ÖÚ Ω"¯u DS{MÇ˚ˆ¡+9õÚ8C0˙ë»õ†–,ı®»hX;?Å∞4Ï~≠∂•∂ú’∑≤
+`¥÷Î3Ã¶-‚æGÃ!Dä
+Û"·û:tã«ˇÇúß¶ÒﬁÍs¬F\±ﬂT∫˝:œXaºﬁ[y˙Rî1kÍé,-Á¶©ÓuK¬,·ﬂ⁄G¬ìªr√y'G"<;ÍÔ∞˛£'ÍI7¶[á(Û†ê˝¡"Ã˛¡∞îöÙ
+étmäìÂØÜ2‰‹Ó!L%≠ôVL∞hÜ“&›„©7ƒBtz˜Mˇõ ˝¥€¨¡”ê™≥ç¡)O©9ãV›ƒTV’ÓO˝1Ω©ùi‹ÌêT¶DâR`ß:‹x¯ó$›$U PΩÅ•+π	søﬁe%’ËZßrm⁄Û‘b¨9?&=#∑o.≠ƒ-(˝ÅRØ¯l>Éˆ—Ø¶h?tûÊΩó
+ï“4™©$ÊÏ`ˆß%%Ê û›πX†*iAïir[F†erVals°hocspValsÅY◊0Ç”
+ †ÇÃ0Ç»	+0Çπ0Çµ0ÅÈ¢-“Ä3óç∂û¸∏5A“§:÷20261223170752Z0Åò0Åï0I0	+ ﬂÇ7S^Sÿ3±‡=$5ÒuÊ·
+9=G‹óèØà{MsÕÂÓ§•*•¸ÈpåÚÄ1ÓDdsÄ 20261223170752Z†20261230170751Z°"0 0	+020161225170752Z°#0!0	+0˙˙F’µﬂ-…·û?ÌN„0	*ÜHÜ˜ ÇÅ olÜHuuËıÏæü3‹à›°]À.)∏æ÷Ç+øÛ;HÖxXÊ•#LÖ«Tô,&JAä≥¢©wé|2ÿƒé;é‡jˆtÂ“Ù]ÃCÔXniı<íµówKÅüíÉ§ —Ùﬂ∑6ùÈ˜á‘ø— g@<âcK5r¡^Iòüß§èSÇE@ócù\WKµÄë”ãRçâJœÒäfO¬,¯GßÜ£wŒ∆üﬁ£ù⁄
+#†4˛π¶jﬂµí⁄‰ØÚ{h∂Œë„›ªµ≈‘Zmz~$u–¢Â˘]£öÌ¨©x ≤≥Ë«W8¢Ï[ÎXdYÓ∫%@ådtÃyÒøNHjCÀö€0f≥¡=º9≤~ìQ@Õ‚ˆQ©‰KKçZ	‡≤
+ÿìvYJÚ~û„ï››Q:∏†‚üo]8z¨†‚n¿ß«\¥k—ìÀ∫¶Yeûì&}XqÊö4¶ÑµÌ¯$Çâ¨^ ßœ∂ï¿ó@	ì ò∏JΩÁE¢	îÎà!–o#‡iº´s	>ãa/†Ç10Ç-0Ç)0Ç†S!22y[<W3◊;]0	*ÜHÜ˜ 0J1!0USSL.com C2PA ICA R1 202510U
+SSL Corporation10	UUS0261104111800Z271104111759Z0M10	UUS10U
+SSL Corp1+0)U"SSL.com C2PA ICA R1 OCSP Responder0Ç¢0	*ÜHÜ˜ Çè 0ÇäÇÅ ∫#è05p!"ﬁ-3•.h€ﬁXB´8;˛Õæ9÷åo¿ÆsXè•vÃqmÔL»/”†|lH)Aƒ§y«êæÖ∆ZztOÓ0[õ:í›ïCÊü¨›6çú ïàäÜ:Âœ£Jˆ8µíˆï[”rç`\F∞˘˘¥€,8’é  0QÂ¢ìã¯,êÒ{å’é`ÏHÏŒ£/≠¥àcgˇΩn*Ó´Dk–x•-y„˛£4 ‡îÚ/:jXf˚J◊›vù≤ﬁy‰™√à`6OqÂêÂZ/^•DïÒ§!fmSªÿv. ·‘a⁄™»¬∏ãL])[ÌVÉÈ;€≠}º!œX…‹<1pﬂqâä~æ>Ü^ﬁL›‹ÃÙÁÅ>Û»m˛ìrÆ‹Ú€Æ_√ q≤$Axﬂ?Q!¨Û≤<PÌ1ƒ≠(èÇf ø7#‹c÷|ËzÆgÌ∆π¯ã¨ÈîäXMπ)P—bXØ^ÜR ˚~åOC⁄Dípê~°øò„ £Åá0ÅÑ0Uˇ0 0U#0Ä9=G‹óèØà{MsÕÂÓ§•*0	+0 0U%0
++	0U-“Ä3óç∂û¸∏5A“§:÷0UˇÄ0	*ÜHÜ˜ Ç √ú‹U‰qú/ﬁz˛Aõ‘9†e8§–J=‡≤¶#{v(iOíênaΩˆœËÅÏ
+ˆép˛‹Ÿ7∂g	ÆcÒ¸í∫A"ZDi…4’Æ)[ÿ3ó®bb'R˘;6ï"cf√e+‰rf;=A»sòßØ{òejæX˚æN “_˘ßæˆT8“÷˝F•'üê“–âjp^ºYìÄZM;Háº3°Ô@~ˆÛäµ[ﬁ~Æ$75â§!—VÔp§Ï€‘<@ºC«√%Bç˜˙?·;;Dﬁõ1Xá#‰Ë”K£àóKÿ¶©ø/´N‹˛Gs	n)M# ÈIlK0äOÌ„ﬁFGÎ |Î“âÇÜ˙‹ D†T†Û–+â∞ﬂZ∞8Y`Ú@JÕ_œ¨’†¨Ms√¶Ïø°a#ﬂ9ækﬂTÓ…ÑÏAvôa÷®ù“['©PäÈ_Ò¡ï1≈˙|bˇÏÓ—Z	]ò÷+Qôßmô{~&”}?üÈ’∑©‡ iß‡*»$bï0j/dê—Ò4£©u
+Ò*Óî|v$˚npÃ€…È§ñ>Qßá?}„îe`K}∑Ïß÷Ωòö¥™¸GËx«éTı≤À˝9ìª4%À‘≈∂OÆ•)äHaâ∑PàˆxQ‘®5Œ1v¿•∞ìüÙ≠?≠R¯Ÿ\ó∏ÌLª&cpadY&t                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    ˆY ÅD$é‡àˆªµ∂–∆∫ä3^ë…NiEÕqõ’¸Å∂û€~%UË1ÂUcy(ah‰V¨íŒÆ©ÏòùçûqÃÆJ^”yÒ∏tÙÃíjå^éQ¯8ÿ43Z
+˚/ó≥7˝≠‰'Ø}AπK‘NœYï‚æ˚¸+‹c<†ÀKÂB¬ÙZà§ﬁê\Ÿ∞©√ÅS,ûÚñ«IVZÚòkeÏk∑ˇ Y,_^U‡¸Lü]˜QSßjÊ\ëÁ—WBXÅ‰⁄∞Wñ∏!g◊ky»„ˆ‚∫ΩM™§Ç$n˛âbvÉ:ıúëﬁÖ˙≤Rº∫º";t¨Jñ_SIâµn$E±¸Tò”%ú[‰^ôx√
+endstream
+endobj
+17 0 obj
+<< /AFRelationship /C2PA_Manifest /Desc (Content Credentials) /F (Content Credentials) /EF << /F 16 0 R >> /Subtype (application/c2pa) /Type /Filespec /UF (Content Credentials) >>
+endobj
+xref
+3 1
+0000016392 00001 n 
+16 2
+0000016527 00000 n 
+0000040906 00000 n 
+trailer
+<< /Size 18 /Root 3 1 R /Prev 15993 >>
+startxref
+41102
+%%EOF
